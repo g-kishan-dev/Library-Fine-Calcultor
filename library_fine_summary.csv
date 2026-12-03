@@ -1,0 +1,51 @@
+Book Title,Student Name,Due Date,Return Date,Fine Rate,Late Days,Total Fine
+"The Alchemist","Aarav Sharma",2026-09-08,2026-09-06,2.00,0,0.00
+"Wings of Fire","Ananya Reddy",2026-09-13,2026-09-13,2.00,0,0.00
+"Atomic Habits","Rahul Kumar",2026-09-19,2026-09-20,2.00,1,2.00
+"Rich Dad Poor Dad","Priya Nair",2026-09-12,2026-09-15,2.00,3,6.00
+"The 5 AM Club","Arjun Rao",2026-09-30,2026-10-05,2.00,5,10.00
+"Ikigai","Sneha Patel",2026-09-18,2026-09-25,2.00,7,14.00
+"Think Like a Monk","Vikram Singh",2026-09-23,2026-09-22,2.00,0,0.00
+"Deep Work","Kavya Reddy",2026-09-29,2026-10-01,2.00,2,4.00
+"The Power of Habit","Rohan Gupta",2026-09-22,2026-09-26,2.00,4,8.00
+"The Psychology of Money","Meera Iyer",2026-10-10,2026-10-10,2.00,0,0.00
+"Clean Code","Aditya Verma",2026-09-28,2026-09-26,2.00,0,0.00
+"Introduction to Algorithms","Ishita Das",2026-10-03,2026-10-03,2.00,0,0.00
+"Python Crash Course","Sai Krishna",2026-10-09,2026-10-10,2.00,1,2.00
+"Java: The Complete Reference","Pooja Menon",2026-10-02,2026-10-05,2.00,3,6.00
+"Database System Concepts","Karthik Raju",2026-10-20,2026-10-25,2.00,5,10.00
+"Operating System Concepts","Nithya Rao",2026-10-08,2026-10-15,2.00,7,14.00
+"Computer Networks","Abhinav Joshi",2026-10-13,2026-10-12,2.00,0,0.00
+"Artificial Intelligence: A Modern Approach","Divya Sharma",2026-10-19,2026-10-21,2.00,2,4.00
+"Discrete Mathematics","Harsha Vardhan",2026-10-12,2026-10-16,2.00,4,8.00
+"Data Structures and Algorithms","Neha Kapoor",2026-10-30,2026-10-30,2.00,0,0.00
+"Let Us C","Sanjay Kumar",2026-10-18,2026-10-16,2.00,0,0.00
+"Programming in C","Anjali Reddy",2026-10-23,2026-10-23,2.00,0,0.00
+"Head First Java","Manoj Yadav",2026-10-29,2026-10-30,2.00,1,2.00
+"The Pragmatic Programmer","Keerthi S",2026-10-22,2026-10-25,2.00,3,6.00
+"Computer Organization","Varun Reddy",2026-11-09,2026-11-14,2.00,5,10.00
+"Machine Learning","Akhil N",2026-10-28,2026-11-04,2.00,7,14.00
+"Hands-On Machine Learning","Sravya M",2026-11-02,2026-11-01,2.00,0,0.00
+"Design Patterns","Teja K",2026-11-08,2026-11-10,2.00,2,4.00
+"Effective Java","Bhavana P",2026-11-01,2026-11-05,2.00,4,8.00
+"You Don't Know JS","Charan G",2026-11-19,2026-11-19,2.00,0,0.00
+"The Lean Startup","Deepika R",2026-11-07,2026-11-05,2.00,0,0.00
+"Start With Why","Gowtham V",2026-11-12,2026-11-12,2.00,0,0.00
+"Zero to One","Lavanya T",2026-11-18,2026-11-19,2.00,1,2.00
+"Sapiens","Naveen B",2026-11-11,2026-11-14,2.00,3,6.00
+"A Brief History of Time","Pranav S",2026-11-29,2026-12-04,2.00,5,10.00
+"The Hobbit","Ramya K",2026-11-17,2026-11-24,2.00,7,14.00
+"Harry Potter and the Philosopher's Stone","Siddharth M",2026-11-22,2026-11-21,2.00,0,0.00
+"1984","Tanvi J",2026-11-28,2026-11-30,2.00,2,4.00
+"To Kill a Mockingbird","Uday C",2026-11-21,2026-11-25,2.00,4,8.00
+"The Great Gatsby","Vaishnavi D",2026-12-09,2026-12-09,2.00,0,0.00
+"Pride and Prejudice","Yashwanth P",2026-11-27,2026-11-25,2.00,0,0.00
+"The Kite Runner","Zoya A",2026-12-02,2026-12-02,2.00,0,0.00
+"The Book Thief","Madhav R",2026-12-08,2026-12-09,2.00,1,2.00
+"The Fault in Our Stars","Sahithi N",2026-12-01,2026-12-04,2.00,3,6.00
+"The Secret","Vamsi K",2026-12-19,2026-12-24,2.00,5,10.00
+"Man's Search for Meaning","Aishwarya M",2026-12-07,2026-12-14,2.00,7,14.00
+"The Intelligent Investor","Bharath S",2026-12-12,2026-12-11,2.00,0,0.00
+"A Random Walk Down Wall Street","Chandana R",2026-12-18,2026-12-20,2.00,2,4.00
+"The Art of Computer Programming","Dinesh P",2026-12-11,2026-12-15,2.00,4,8.00
+"Computer Science: An Overview","Esha V",2026-12-29,2026-12-29,2.00,0,0.00

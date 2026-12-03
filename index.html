@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Library Fine Calculator</title>
+
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="/style.css">
+
+    <!-- SheetJS Library for CSV and Excel Import -->
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>📚 Library Fine Calculator</h1>
+        <p>Manage book returns and calculate overdue fines</p>
+    </header>
+
+
+    <main>
+
+        <!-- Statistics Section -->
+        <section class="stats">
+
+            <article>
+                <span>Total books</span>
+                <strong id="bookCount">0</strong>
+            </article>
+
+            <article>
+                <span>Overdue books</span>
+                <strong id="lateCount">0</strong>
+            </article>
+
+            <article>
+                <span>Total fine</span>
+                <strong id="totalFine">₹0.00</strong>
+            </article>
+
+        </section>
+
+
+        <!-- Add Book Record Section -->
+        <section class="panel">
+
+            <h2>Add book record</h2>
+
+            <form id="bookForm">
+
+                <label>
+                    Book title
+                    <input
+                        type="text"
+                        name="title"
+                        required
+                        maxlength="99"
+                    >
+                </label>
+
+                <label>
+                    Student name
+                    <input
+                        type="text"
+                        name="student"
+                        maxlength="79"
+                    >
+                </label>
+
+                
+            <label>
+    Book Taken Date
+    <input type="date" name="taken" id="taken" required>
+</label>
+
+<label>
+    Due Days
+    <input
+        type="number"
+        name="dueDays"
+        id="dueDays"
+        min="1"
+        value="7"
+        required
+    >
+</label>
+
+<label>
+    Expected Return Date
+    <input
+        type="date"
+        name="due"
+        id="due"
+        required
+        readonly
+    >
+</label>
+
+<label>
+    Actual Return Date
+    <input
+        type="date"
+        name="returned"
+        id="returned"
+        required
+    >
+</label>
+
+
+                <label>
+                    Fine per late day (₹)
+                    <input
+                        type="number"
+                        name="rate"
+                        value="2"
+                        min="0"
+                        step="0.5"
+                        required
+                    >
+                </label>
+
+                <button type="submit">
+                    Add book &amp; calculate fine
+                </button>
+
+            </form>
+
+            <p id="message" role="status"></p>
+
+        </section>
+
+
+        <!-- Import CSV / Excel Section -->
+        <section class="panel">
+
+            <h2>Import CSV / Excel</h2>
+
+            <p class="hint">
+                Upload a .csv, .xlsx or .xls file.
+                Required columns: Book Title, Student Name,
+                Due Date, Return Date, Fine Rate.
+                Dates must use YYYY-MM-DD.
+            </p>
+
+            <div class="import-row">
+
+                <input
+                    type="file"
+                    id="importFile"
+                    accept=".csv,.xlsx,.xls"
+                >
+
+                <button
+                    id="importButton"
+                    type="button"
+                >
+                    Import and calculate fines
+                </button>
+
+            </div>
+
+            <p id="importStatus" role="status"></p>
+
+            <p class="hint">
+                Imported records are added to the current list
+                and saved to data/library_fine_summary.csv.
+            </p>
+
+        </section>
+
+
+        <!-- Fine Summary Section -->
+        <section class="panel">
+
+            <div class="heading">
+
+                <h2>Fine summary</h2>
+
+                <div>
+
+                    <input
+                        type="text"
+                        id="search"
+                        placeholder="Search book or student"
+                    >
+
+                    <button id="export" type="button">
+                        Export CSV
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Records Table -->
+            <div class="tablewrap">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Book / Student</th>
+                            <th>Due date</th>
+                            <th>Return date</th>
+                            <th>Late days</th>
+                            <th>Fine</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="records">
+                        <!-- Book records will be displayed here -->
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JavaScript File -->
+    <script src="/script.js"></script>
+
+</body>
+
+</html>
